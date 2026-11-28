@@ -1,0 +1,480 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "livio",
+    "repo_name": "livio",
+    "title": "Mario Livio",
+    "base_url": "https://geometor.github.io/livio",
+    "github_url": "https://github.com/geometor/livio",
+    "emblem": "https://geometor.github.io/livio/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/livio/about/",
+      "description": "geometor.livio is developed and maintained by phiarchitect as part of the GEOMETOR organization.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/livio/bibliography.html",
+      "description": "Mario Livio, The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number, Broadway Books (Random House), New York, 2002 (hardcover ISBN 978-0-7679-0815-3; 2003 paperback ISBN 978-0-7679-0816-0).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-livio-2002",
+        "cite-herz-fischler-1998",
+        "cite-markowsky-1992",
+        "cite-curchin-herz-fischler-1981",
+        "cite-douady-couder-1992",
+        "cite-putz-1995",
+        "cite-gummelt-1996",
+        "cite-hill-1995",
+        "cite-viswanath-2000"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Mathematical Catalog",
+      "url": "https://geometor.github.io/livio/catalog/",
+      "description": "A 48-entry exact symbolic mathematical catalog, empirical myth-triage ledger, and cross-corpus concordance inspired by Mario Livio’s The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Mathematical Catalog",
+      "facets": {
+        "author": "Mario Livio (2002) · Exact Synthesis by GEOMETOR",
+        "year": "2002",
+        "year_sort": 2002,
+        "year_display": "2002",
+        "edition_year": "2026"
+      },
+      "labels": [
+        "livio-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/livio/changelog.html",
+      "description": "Initialize geometor.livio (--type catalog): complete 48-entry atomic mathematical catalog (LIV-01.01–LIV-09.03, LIV-APP.01–LIV-APP.10) audited via 100% multimodal vision across Mario Livio’s The Golden Ratio (2002).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/livio/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/livio/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/livio/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/livio/glossary.html",
+      "description": "Open-source scholarly and symbolic engineering workspace containing geometor.livio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Mario Livio",
+      "url": "https://geometor.github.io/livio/",
+      "description": "Astrophysicist Mario Livio brought a keen historical and scientific lens to The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number (2002), separating genuine mathematical elegance from centuries of numerological legend.…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Mario Livio Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize livio (catalog)",
+      "url": "https://geometor.github.io/livio/log/26.319-000000/",
+      "description": "Initialized geometor.livio (catalog archetype) via clerk init: Exact symbolic mathematical catalog and concordance inspired by The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number (Mario Livio).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Initialize livio (catalog)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "catalog"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/livio/log/",
+      "description": "Chronological development and research log for geometor.livio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/livio/__main__/index": {
+      "id": "modules/api/src/geometor/livio/__main__/index",
+      "docname": "modules/api/src/geometor/livio/__main__/index",
+      "type": "article",
+      "title": "src.geometor.livio.__main__",
+      "url": "https://geometor.github.io/livio/modules/api/src/geometor/livio/__main__/",
+      "description": "Package entry point for python -m geometor.livio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "src.geometor.livio.__main__"
+    },
+    "modules/api/src/geometor/livio/app/index": {
+      "id": "modules/api/src/geometor/livio/app/index",
+      "docname": "modules/api/src/geometor/livio/app/index",
+      "type": "article",
+      "title": "src.geometor.livio.app",
+      "url": "https://geometor.github.io/livio/modules/api/src/geometor/livio/app/",
+      "description": "Command-line interface for geometor.livio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "src.geometor.livio.app"
+    },
+    "modules/api/src/geometor/livio/catalog/index": {
+      "id": "modules/api/src/geometor/livio/catalog/index",
+      "docname": "modules/api/src/geometor/livio/catalog/index",
+      "type": "article",
+      "title": "src.geometor.livio.catalog",
+      "url": "https://geometor.github.io/livio/modules/api/src/geometor/livio/catalog/",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "src.geometor.livio.catalog"
+    },
+    "modules/api/src/geometor/livio/index": {
+      "id": "modules/api/src/geometor/livio/index",
+      "docname": "modules/api/src/geometor/livio/index",
+      "type": "article",
+      "title": "src.geometor.livio",
+      "url": "https://geometor.github.io/livio/modules/api/src/geometor/livio/",
+      "description": "Public package interface for geometor.livio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "src.geometor.livio"
+    },
+    "modules/api/src/geometor/livio/invariants/index": {
+      "id": "modules/api/src/geometor/livio/invariants/index",
+      "docname": "modules/api/src/geometor/livio/invariants/index",
+      "type": "article",
+      "title": "src.geometor.livio.invariants",
+      "url": "https://geometor.github.io/livio/modules/api/src/geometor/livio/invariants/",
+      "description": "Exact symbolic verification of theorems, appendices, and residuals in geometor.livio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "src.geometor.livio.invariants"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/livio/modules/",
+      "description": "API summary for geometor.livio:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/euclid": {
+      "id": "people/euclid",
+      "docname": "people/euclid",
+      "type": "person",
+      "title": "Euclid of Alexandria",
+      "url": "https://geometor.github.io/livio/people/euclid.html",
+      "description": "Author of the Elements, codifying Division in Extreme and Mean Ratio (II.11, VI.def.3, VI.30), the regular pentagon and decagon (IV.10–11), the infinitude of primes (IX.20), and the five Platonic solids (Book XIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "fl. c. 300 BCE",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "people/historiographers": {
+      "id": "people/historiographers",
+      "docname": "people/historiographers",
+      "type": "person",
+      "title": "Roger Herz-Fischler & George Markowsky",
+      "url": "https://geometor.github.io/livio/people/historiographers.html",
+      "description": "Primary critical scholars whose documentary histories and statistical tests dismantled modern myths surrounding the Great Pyramid, Parthenon, Mona Lisa, Seurat, Fechner’s rectangles, and Duckworth’s Aeneid ratios.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Roger Herz-Fischler & George Markowsky",
+      "facets": {
+        "death_year": "1940",
+        "death_year_sort": 1940,
+        "death_label": "1940",
+        "lifespan": "b. 1940"
+      },
+      "labels": [
+        "person-historiographers"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/livio/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/islamic-algebraists": {
+      "id": "people/islamic-algebraists",
+      "docname": "people/islamic-algebraists",
+      "type": "person",
+      "title": "Al-Khwarizmi & Abu Kamil",
+      "url": "https://geometor.github.io/livio/people/islamic-algebraists.html",
+      "description": "Founders of algebraic golden-section analysis: al-Khwarizmi’s Kitāb al-Jabr 10x = (10 - x)^2 problem mirrors Euclid II.11, and Abu Kamil’s treatise on the pentagon and decagon influenced Fibonacci’s Practica geometriae.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Al-Khwarizmi & Abu Kamil",
+      "facets": {
+        "death_year": "850",
+        "death_year_sort": 850,
+        "death_label": "850",
+        "lifespan": "c. 780–850"
+      },
+      "labels": [
+        "person-islamic-algebraists"
+      ]
+    },
+    "people/mario-livio": {
+      "id": "people/mario-livio",
+      "docname": "people/mario-livio",
+      "type": "person",
+      "title": "Mario Livio",
+      "url": "https://geometor.github.io/livio/people/mario-livio.html",
+      "description": "Astrophysicist (Space Telescope Science Institute; Technion) and author of The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number (Broadway Books, 2002).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Mario Livio",
+      "facets": {
+        "death_year": "1945",
+        "death_year_sort": 1945,
+        "death_label": "1945",
+        "lifespan": "b. 1945"
+      },
+      "labels": [
+        "person-mario-livio"
+      ]
+    },
+    "people/modern-physics": {
+      "id": "people/modern-physics",
+      "docname": "people/modern-physics",
+      "type": "person",
+      "title": "Roger Penrose, Dan Shechtman & Divakar Viswanath",
+      "url": "https://geometor.github.io/livio/people/modern-physics.html",
+      "description": "Pioneers of modern aperiodic and stochastic phi mathematics: Penrose’s fivefold kite-and-dart / golden-rhombus tilings, Shechtman’s 1984 discovery of icosahedral quasicrystals, and Viswanath’s 1999 random Fibonacci…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Roger Penrose, Dan Shechtman & Divakar Viswanath",
+      "facets": {
+        "death_year": "1931",
+        "death_year_sort": 1931,
+        "death_label": "1931",
+        "lifespan": "b. 1931"
+      },
+      "labels": [
+        "person-modern-physics"
+      ]
+    },
+    "people/renaissance-polyhedra": {
+      "id": "people/renaissance-polyhedra",
+      "docname": "people/renaissance-polyhedra",
+      "type": "person",
+      "title": "Piero della Francesca, Luca Pacioli & Johannes Kepler",
+      "url": "https://geometor.github.io/livio/people/renaissance-polyhedra.html",
+      "description": "Renaissance architects of polyhedral mathbb{Q}(phi) geometry: Piero’s Libellus de quinque corporibus regularibus and five-circle packing, Pacioli’s De Divina Proportione (1509, illustrated by Leonardo da Vinci),…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Piero della Francesca, Luca Pacioli & Johannes Kepler",
+      "facets": {
+        "death_year": "1492",
+        "death_year_sort": 1492,
+        "death_label": "1492",
+        "lifespan": "c. 1415–1492"
+      },
+      "labels": [
+        "person-renaissance-polyhedra"
+      ]
+    },
+    "people/sanskrit-prosodists": {
+      "id": "people/sanskrit-prosodists",
+      "docname": "people/sanskrit-prosodists",
+      "type": "person",
+      "title": "Virahāṅka, Gopāla & Hemacandra",
+      "url": "https://geometor.github.io/livio/people/sanskrit-prosodists.html",
+      "description": "Indian prosodists who formulated the exact recurrence M_n = M_{n-1} + M_{n-2} to enumerate Sanskrit mātrā-vṛtta poetic meters prior to Fibonacci’s Liber abaci (1202).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Virahāṅka, Gopāla & Hemacandra",
+      "facets": {
+        "death_year": "1133",
+        "death_year_sort": 1133,
+        "death_label": "1133",
+        "lifespan": "fl. 1133"
+      },
+      "labels": [
+        "person-sanskrit-prosodists"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/livio/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/livio-2002-golden-ratio": {
+      "id": "sources/livio-2002-golden-ratio",
+      "docname": "sources/livio-2002-golden-ratio",
+      "type": "source_record",
+      "title": "The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number (2002)",
+      "url": "https://geometor.github.io/livio/sources/livio-2002-golden-ratio.html",
+      "description": "268-page study copy (omits print pp. 103, 108, 205, 256); indexed as a non-derivative symbolic catalog.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number (2002)",
+      "facets": {
+        "author": "Mario Livio",
+        "year": "2002",
+        "year_sort": 2002,
+        "year_display": "2002",
+        "era": "17 U.S.C. § 102(b) Catalog",
+        "site_url": "https://geometor.github.io/livio/",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-livio-2002-golden-ratio"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/livio/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/livio/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-livio-2002": "bibliography",
+    "cite-herz-fischler-1998": "bibliography",
+    "cite-markowsky-1992": "bibliography",
+    "cite-curchin-herz-fischler-1981": "bibliography",
+    "cite-douady-couder-1992": "bibliography",
+    "cite-putz-1995": "bibliography",
+    "cite-gummelt-1996": "bibliography",
+    "cite-hill-1995": "bibliography",
+    "cite-viswanath-2000": "bibliography",
+    "livio-catalog": "catalog/index",
+    "connect": "connect",
+    "person-euclid": "people/euclid",
+    "person-historiographers": "people/historiographers",
+    "persons": "people/index",
+    "person-islamic-algebraists": "people/islamic-algebraists",
+    "person-mario-livio": "people/mario-livio",
+    "person-modern-physics": "people/modern-physics",
+    "person-renaissance-polyhedra": "people/renaissance-polyhedra",
+    "person-sanskrit-prosodists": "people/sanskrit-prosodists",
+    "sources": "sources/index",
+    "source-livio-2002-golden-ratio": "sources/livio-2002-golden-ratio",
+    "usage": "usage/index"
+  }
+}
