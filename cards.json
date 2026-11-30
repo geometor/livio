@@ -23,27 +23,238 @@
       "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/curchin-herz-fischler-1981": {
+      "id": "bibliography/curchin-herz-fischler-1981",
+      "docname": "bibliography/curchin-herz-fischler-1981",
+      "type": "reference",
+      "title": "De Aliquibus Numeris Aureis",
+      "url": "https://geometor.github.io/livio/bibliography/curchin-herz-fischler-1981.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Leonard A. Curchin & Roger Herz-Fischler, “De Aliquibus Numeris Aureis: Or, Was Vergil Using the Golden Section in the Aeneid?”, 1981 (mathematical refutation of George E. Duckworth’s Structural Patterns and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "De Aliquibus Numeris Aureis",
+      "facets": {
+        "author": "Leonard A. Curchin & Roger Herz-Fischler",
+        "year": "1962",
+        "year_sort": 1962,
+        "year_display": "1962",
+        "edition_year": "1981"
+      },
+      "bib": {
+        "citation_key": "curchin_herz_fischler_1981"
+      },
+      "labels": [
+        "cite-curchin-herz-fischler-1981"
+      ]
+    },
+    "bibliography/douady-couder-1992": {
+      "id": "bibliography/douady-couder-1992",
+      "docname": "bibliography/douady-couder-1992",
+      "type": "reference",
+      "title": "Phyllotaxis as a Physical Self-Organized Growth Process",
+      "url": "https://geometor.github.io/livio/bibliography/douady-couder-1992.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Stéphane Douady & Yves Couder, “Phyllotaxis as a Physical Self-Organized Growth Process,” Physical Review Letters, Vol. 68 (1992), pp. 2098–2101.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Phyllotaxis as a Physical Self-Organized Growth Process",
+      "facets": {
+        "author": "Stéphane Douady & Yves Couder",
+        "year": "1992",
+        "year_sort": 1992,
+        "year_display": "1992"
+      },
+      "bib": {
+        "citation_key": "douady_couder_1992"
+      },
+      "labels": [
+        "cite-douady-couder-1992"
+      ]
+    },
+    "bibliography/gummelt-1996": {
+      "id": "bibliography/gummelt-1996",
+      "docname": "bibliography/gummelt-1996",
+      "type": "reference",
+      "title": "Penrose Tilings as Coverings of Congruent Decagons",
+      "url": "https://geometor.github.io/livio/bibliography/gummelt-1996.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Petra Gummelt, “Penrose Tilings as Coverings of Congruent Decagons,” Geometriae Dedicata, Vol. 62 (1996), pp. 1–17.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Penrose Tilings as Coverings of Congruent Decagons",
+      "facets": {
+        "author": "Petra Gummelt",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996"
+      },
+      "bib": {
+        "citation_key": "gummelt_1996"
+      },
+      "labels": [
+        "cite-gummelt-1996"
+      ]
+    },
+    "bibliography/herz-fischler-1998": {
+      "id": "bibliography/herz-fischler-1998",
+      "docname": "bibliography/herz-fischler-1998",
+      "type": "reference",
+      "title": "A Mathematical History of the Golden Number",
+      "url": "https://geometor.github.io/livio/bibliography/herz-fischler-1998.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Roger Herz-Fischler, A Mathematical History of the Golden Number, Dover Publications, Mineola, NY, 1998 (unabridged republication of A Mathematical History of Division in Extreme and Mean Ratio, Wilfrid Laurier…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "A Mathematical History of the Golden Number",
+      "facets": {
+        "author": "Roger Herz-Fischler",
+        "year": "1987",
+        "year_sort": 1987,
+        "year_display": "1987",
+        "edition_year": "1998"
+      },
+      "bib": {
+        "citation_key": "herz_fischler_1998"
+      },
+      "labels": [
+        "cite-herz-fischler-1998"
+      ]
+    },
+    "bibliography/hill-1995": {
+      "id": "bibliography/hill-1995",
+      "docname": "bibliography/hill-1995",
+      "type": "reference",
+      "title": "A Statistical Derivation of the Significant-Digit Law",
+      "url": "https://geometor.github.io/livio/bibliography/hill-1995.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Theodore P. Hill, “A Statistical Derivation of the Significant-Digit Law,” Statistical Science, Vol. 10, No. 4 (1995), pp. 354–363.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "A Statistical Derivation of the Significant-Digit Law",
+      "facets": {
+        "author": "Theodore P. Hill",
+        "year": "1995",
+        "year_sort": 1995,
+        "year_display": "1995"
+      },
+      "bib": {
+        "citation_key": "hill_1995"
+      },
+      "labels": [
+        "cite-hill-1995"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/livio/bibliography.html",
+      "url": "https://geometor.github.io/livio/bibliography/",
       "kicker": "GEOMETOR • livio",
-      "description": "Mario Livio, The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number, Broadway Books (Random House), New York, 2002 (hardcover ISBN 978-0-7679-0815-3; 2003 paperback ISBN 978-0-7679-0816-0).",
-      "description_source": "fallback",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-livio-2002",
-        "cite-herz-fischler-1998",
-        "cite-markowsky-1992",
-        "cite-curchin-herz-fischler-1981",
-        "cite-douady-couder-1992",
-        "cite-putz-1995",
-        "cite-gummelt-1996",
-        "cite-hill-1995",
+        "bibliography"
+      ]
+    },
+    "bibliography/livio-2002": {
+      "id": "bibliography/livio-2002",
+      "docname": "bibliography/livio-2002",
+      "type": "reference",
+      "title": "The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number",
+      "url": "https://geometor.github.io/livio/bibliography/livio-2002.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Mario Livio, The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number, Broadway Books (Random House), New York, 2002 (hardcover ISBN 978-0-7679-0815-3; 2003 paperback ISBN 978-0-7679-0816-0).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "The Golden Ratio: The Story of Phi, the World’s Most Astonishing Number",
+      "facets": {
+        "author": "Mario Livio",
+        "year": "2002",
+        "year_sort": 2002,
+        "year_display": "2002",
+        "edition_year": "2003"
+      },
+      "bib": {
+        "citation_key": "livio_2002"
+      },
+      "labels": [
+        "cite-livio-2002"
+      ]
+    },
+    "bibliography/markowsky-1992": {
+      "id": "bibliography/markowsky-1992",
+      "docname": "bibliography/markowsky-1992",
+      "type": "reference",
+      "title": "Misconceptions about the Golden Ratio",
+      "url": "https://geometor.github.io/livio/bibliography/markowsky-1992.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "George Markowsky, “Misconceptions about the Golden Ratio,” The College Mathematics Journal, Vol. 23, No. 1 (January 1992), pp. 2–19.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Misconceptions about the Golden Ratio",
+      "facets": {
+        "author": "George Markowsky",
+        "year": "1992",
+        "year_sort": 1992,
+        "year_display": "1992"
+      },
+      "bib": {
+        "citation_key": "markowsky_1992"
+      },
+      "labels": [
+        "cite-markowsky-1992"
+      ]
+    },
+    "bibliography/putz-1995": {
+      "id": "bibliography/putz-1995",
+      "docname": "bibliography/putz-1995",
+      "type": "reference",
+      "title": "The Golden Section and the Piano Sonatas of Mozart",
+      "url": "https://geometor.github.io/livio/bibliography/putz-1995.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "John F. Putz, “The Golden Section and the Piano Sonatas of Mozart,” Mathematics Magazine, Vol. 68, No. 4 (October 1995), pp. 275–282.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "The Golden Section and the Piano Sonatas of Mozart",
+      "facets": {
+        "author": "John F. Putz",
+        "year": "1995",
+        "year_sort": 1995,
+        "year_display": "1995"
+      },
+      "bib": {
+        "citation_key": "putz_1995"
+      },
+      "labels": [
+        "cite-putz-1995"
+      ]
+    },
+    "bibliography/viswanath-2000": {
+      "id": "bibliography/viswanath-2000",
+      "docname": "bibliography/viswanath-2000",
+      "type": "reference",
+      "title": "Random Fibonacci Sequences and the Number 1.13198824",
+      "url": "https://geometor.github.io/livio/bibliography/viswanath-2000.html",
+      "kicker": "GEOMETOR • livio",
+      "description": "Divakar Viswanath, “Random Fibonacci Sequences and the Number 1.13198824…,” Mathematics of Computation, Vol. 69, No. 231 (2000), pp. 1131–1155.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
+      "image_alt": "Random Fibonacci Sequences and the Number 1.13198824",
+      "facets": {
+        "author": "Divakar Viswanath",
+        "year": "1131",
+        "year_sort": 1131,
+        "year_display": "1131",
+        "edition_year": "2000"
+      },
+      "bib": {
+        "citation_key": "viswanath_2000"
+      },
+      "labels": [
         "cite-viswanath-2000"
       ]
     },
@@ -483,16 +694,16 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-livio-2002": "bibliography",
-    "cite-herz-fischler-1998": "bibliography",
-    "cite-markowsky-1992": "bibliography",
-    "cite-curchin-herz-fischler-1981": "bibliography",
-    "cite-douady-couder-1992": "bibliography",
-    "cite-putz-1995": "bibliography",
-    "cite-gummelt-1996": "bibliography",
-    "cite-hill-1995": "bibliography",
-    "cite-viswanath-2000": "bibliography",
+    "cite-curchin-herz-fischler-1981": "bibliography/curchin-herz-fischler-1981",
+    "cite-douady-couder-1992": "bibliography/douady-couder-1992",
+    "cite-gummelt-1996": "bibliography/gummelt-1996",
+    "cite-herz-fischler-1998": "bibliography/herz-fischler-1998",
+    "cite-hill-1995": "bibliography/hill-1995",
+    "bibliography": "bibliography/index",
+    "cite-livio-2002": "bibliography/livio-2002",
+    "cite-markowsky-1992": "bibliography/markowsky-1992",
+    "cite-putz-1995": "bibliography/putz-1995",
+    "cite-viswanath-2000": "bibliography/viswanath-2000",
     "livio-catalog": "catalog/index",
     "connect": "connect",
     "person-euclid": "people/euclid",

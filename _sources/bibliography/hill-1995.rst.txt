@@ -1,0 +1,16 @@
+:type: reference
+:author: Theodore P. Hill
+:year: 1995
+:citation_key: hill_1995
+:description: Theodore P. Hill, "A Statistical Derivation of the Significant-Digit Law," Statistical Science, Vol. 10, No. 4 (1995), pp. 354–363.
+
+.. _cite-hill-1995:
+
+A Statistical Derivation of the Significant-Digit Law
+=====================================================
+
+**Theodore P. Hill**, "A Statistical Derivation of the Significant-Digit Law," *Statistical Science*, Vol. 10, No. 4 (1995), pp. 354–363.
+
+.. citation-formats::
+
+.. backlinks::
