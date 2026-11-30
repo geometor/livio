@@ -9,6 +9,8 @@
 :year: 2002
 :edition_year: 2026
 :excerpt: A 48-entry exact symbolic mathematical catalog, empirical myth-triage ledger, and cross-corpus concordance inspired by Mario Livio's The Golden Ratio: The Story of Phi, the World's Most Astonishing Number.
+:kicker: Broadway Books · 2002 · 9 Chapters · 10 Appendices · 48 Entries
+:description: 48 atomic catalog entries (LIV-01.01 through LIV-APP.10) uniting exact symbolic algebra in geometor.livio.invariants with a structured myth-triage ledger and a five-way golden-ratio concordance.
 
 .. _livio-catalog:
 
