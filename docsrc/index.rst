@@ -17,19 +17,9 @@ Astrophysicist **Mario Livio** brought a keen historical and scientific lens to 
 Inside This Reference
 ---------------------
 
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Broadway Books · 2002 · 9 Chapters · 10 Appendices · 48 Entries
-
-      **The Golden Ratio — Mathematical Catalog, Myth Triage & Concordance** — 48 atomic catalog entries (``LIV-01.01`` through ``LIV-APP.10``) uniting exact symbolic algebra in ``geometor.livio.invariants`` with a structured myth-triage ledger and a five-way golden-ratio concordance.
-
-      .. container:: home-actions
-
-         * :doc:`Open Mathematical Catalog → <catalog/index>`
-         * :doc:`Explore Demos → <demos/index>`
-         * :doc:`Python Modules → <modules/index>`
+.. card:: catalog/index
+   :layout: hero
+   :highlights: Demos <demos/index>, Python Modules <modules/index>
 
 Key Features
 ------------
