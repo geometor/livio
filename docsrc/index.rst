@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Mario Livio, Roger Herz-Fischler, Piero della Francesca, and cited scholars
-      * :doc:`Bibliography <bibliography>` — Primary 2002 edition and historiographic literature
+      * :doc:`Bibliography </bibliography/index>` — Primary 2002 edition and historiographic literature
       * :doc:`Glossary <glossary>` — Key definitions of *tomē*, *seked*, quasicrystals, and golden-ratio invariants
 
    .. container:: home-col
@@ -72,7 +72,7 @@ Reference & Project
    catalog/index
    about/index
    people/index
-   bibliography
+   bibliography/index
    usage/index
    demos/index
    todos/index

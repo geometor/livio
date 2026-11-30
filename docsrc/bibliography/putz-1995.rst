@@ -1,0 +1,16 @@
+:type: reference
+:author: John F. Putz
+:year: 1995
+:citation_key: putz_1995
+:description: John F. Putz, "The Golden Section and the Piano Sonatas of Mozart," Mathematics Magazine, Vol. 68, No. 4 (October 1995), pp. 275–282.
+
+.. _cite-putz-1995:
+
+The Golden Section and the Piano Sonatas of Mozart
+==================================================
+
+**John F. Putz**, "The Golden Section and the Piano Sonatas of Mozart," *Mathematics Magazine*, Vol. 68, No. 4 (October 1995), pp. 275–282.
+
+.. citation-formats::
+
+.. backlinks::
