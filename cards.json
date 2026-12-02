@@ -633,7 +633,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/livio/sources/",
       "kicker": "GEOMETOR • livio",
-      "description_source": "empty",
+      "description": "This codex organizes The Golden Ratio — Mathematical Catalog, Myth Triage & Concordance into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/livio/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -657,7 +658,6 @@
         "year_sort": 2002,
         "year_display": "2002",
         "era": "17 U.S.C. § 102(b) Catalog",
-        "site_url": "https://geometor.github.io/livio/",
         "languages": [
           "English"
         ]

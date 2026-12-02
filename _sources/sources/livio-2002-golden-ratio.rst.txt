@@ -3,7 +3,6 @@
 :year: 2002
 :era: 17 U.S.C. § 102(b) Catalog
 :languages: English
-:site_url: https://geometor.github.io/livio/
 :excerpt: 268-page study copy (omits print pp. 103, 108, 205, 256); indexed as a non-derivative symbolic catalog.
 :description: 268-page study copy (omits print pp. 103, 108, 205, 256); indexed as a non-derivative symbolic catalog.
 :citation_key: livio_2002_golden_ratio
